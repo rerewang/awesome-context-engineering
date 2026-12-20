@@ -21,6 +21,7 @@
 * **[GitHub Repository](https://github.com/agents-md/agents-md)** - Source code and documentation
 * **[Quick Start Guide](https://agents.md/#quick-start)** - Get up and running in minutes
 * **[Community Examples](https://agents.md/#examples)** - Real-world implementations
+* **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
