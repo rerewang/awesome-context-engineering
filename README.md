@@ -129,6 +129,7 @@
 * **RAG (Retrieval-Augmented Generation)** - Dynamic context building from external knowledge bases
 * **Chain-of-Thought** - Structured reasoning that maintains context coherence
 * **Tree-of-Thoughts** - Branching thought processes for complex context management
+* **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** - Local Rust CLI that compresses prompts/context, estimates tokens, summarizes long chats, and tracks usage budgets so Claude limits last longer
 
 ### Development Tools
 * **LangChain** - Build context-aware AI applications
